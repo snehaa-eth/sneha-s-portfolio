@@ -1,4 +1,3 @@
-import Simulator from "@/components/Simulator";
 import Projects from "@/components/Projects";
 import CommandMenu from "@/components/CommandMenu";
 import Story from "@/components/Story";
@@ -44,18 +43,6 @@ export default function Home() {
               </details>
             ))}
           </div>
-        </Reveal>
-
-        <Reveal id="try" className="band split">
-          <div>
-            <h2 className="sec">Play with one fix</h2>
-            <p className="secnote big">
-              Candidates on slow connections used to wait up to ~40 minutes after pressing
-              Submit. Drag the sliders to see the old recording pipeline against the one
-              I rebuilt.
-            </p>
-          </div>
-          <Simulator />
         </Reveal>
 
         <Reveal id="work" className="band">

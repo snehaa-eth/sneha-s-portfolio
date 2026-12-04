@@ -19,7 +19,6 @@ export default function CommandMenu() {
     } },
     { label: "Open my resume (PDF)", hint: "1 page", run: open(RESUME) },
     { label: "Case studies", hint: "Problem, build, tradeoff, result", run: go("cases") },
-    { label: "Recording simulator", hint: "Interactive", run: go("top") },
     { label: "Experience", hint: "Proof of Skill, StreamNFT", run: go("work") },
     { label: "Projects", hint: "AI, full-stack, web3", run: go("projects") },
     { label: "GitHub", hint: "snehaa-eth", run: open(GITHUB) },
