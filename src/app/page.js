@@ -1,10 +1,10 @@
 import Simulator from "@/components/Simulator";
 import Projects from "@/components/Projects";
 import CommandMenu from "@/components/CommandMenu";
-import HeroScene from "@/components/HeroScene";
+import Story from "@/components/Story";
 import Reveal from "@/components/Reveal";
 import {
-  EMAIL, RESUME, GITHUB, LINKEDIN, stats, cases, jobs, earlier, recognition,
+  EMAIL, RESUME, LINKEDIN, cases, jobs, earlier,
 } from "@/data/site";
 
 export default function Home() {
@@ -22,32 +22,7 @@ export default function Home() {
       </header>
 
       <main>
-        <section id="top" className="hero">
-          <HeroScene />
-          <div className="intro">
-            <p className="eyebrow">Product engineer · Mumbai · open to remote</p>
-            <h1>I build AI agents that hold up in production.</h1>
-            <p className="lede">
-              ~3 years at early-stage startups. Founding engineer on a product that grew
-              to 267K users; now building AI agents, LLM pipelines and the infrastructure
-              under them at Proof of Skill.
-            </p>
-            <p className="ctas">
-              <a className="btn solid" href={RESUME} target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
-              <a className="btn" href={`mailto:${EMAIL}`}>Email me</a>
-              <a className="btn" href={GITHUB} target="_blank" rel="noopener noreferrer">GitHub</a>
-            </p>
-          </div>
-        </section>
-
-        <Reveal className="band stats" aria-label="Results">
-          {stats.map((s) => (
-            <div key={s.label} className="stat">
-              <span className="num">{s.big}</span>
-              <span>{s.label}</span>
-            </div>
-          ))}
-        </Reveal>
+        <Story />
 
         <Reveal id="cases" className="band">
           <h2 className="sec">Case studies</h2>
@@ -112,17 +87,8 @@ export default function Home() {
           <Projects />
         </Reveal>
 
-        <Reveal className="band stats" aria-label="Recognition">
-          {recognition.map((r) => (
-            <div key={r.label} className="stat">
-              <span className="num">{r.big}</span>
-              <span>{r.label}</span>
-            </div>
-          ))}
-        </Reveal>
-
         <Reveal id="contact" className="band contact">
-          <h2>Building something with AI agents? Let&apos;s talk.</h2>
+          <h2>Want to build something together?</h2>
           <p className="mail">{EMAIL}</p>
           <p className="ctas">
             <a className="btn solid" href={`mailto:${EMAIL}`}>Email me</a>
