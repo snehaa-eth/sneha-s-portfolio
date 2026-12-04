@@ -56,8 +56,8 @@ export default function Simulator() {
 
   return (
     <div className="sim">
-      <p className="eyebrow">Try it: the recording fix</p>
-      <h2 className="simtitle">How long does a candidate wait after pressing Submit?</h2>
+      <p className="eyebrow">Recording pipeline</p>
+      <h3 className="simtitle">How long does a candidate wait after pressing Submit?</h3>
 
       <label className="ctl" htmlFor="up">
         <span>Upload speed</span>
