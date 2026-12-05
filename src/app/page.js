@@ -3,7 +3,7 @@ import CommandMenu from "@/components/CommandMenu";
 import Story from "@/components/Story";
 import Reveal from "@/components/Reveal";
 import {
-  EMAIL, RESUME, LINKEDIN, cases, jobs, earlier,
+  EMAIL, RESUME, LINKEDIN, NOTION, cases, jobs, earlier,
 } from "@/data/site";
 
 export default function Home() {
@@ -81,6 +81,7 @@ export default function Home() {
             <a className="btn solid" href={`mailto:${EMAIL}`}>Email me</a>
             <a className="btn" href={LINKEDIN} target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a className="btn" href={RESUME} target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+            <a className="btn" href={NOTION} target="_blank" rel="noopener noreferrer">Full profile (Notion)</a>
           </p>
         </Reveal>
       </main>

@@ -1,6 +1,7 @@
 export const EMAIL = "snehagupta98930@gmail.com";
 export const RESUME = "/Snehaa_Gupta_Resume.pdf";
 export const GITHUB = "https://github.com/snehaa-eth";
+export const NOTION = "https://deeply-wolf-ec1.notion.site/Snehaa-Gupta-snehaa-eth-2a4ab62d31a981a7939ad6e79ee6d973";
 export const LINKEDIN = "https://www.linkedin.com/in/snehaa-gupta-239aa1201/";
 
 export const stats = [

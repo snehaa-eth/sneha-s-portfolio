@@ -2,7 +2,7 @@
 import dynamic from "next/dynamic";
 import { useRef, useState } from "react";
 import { motion, useScroll, useMotionValueEvent, useTransform, useReducedMotion } from "framer-motion";
-import { EMAIL, RESUME, GITHUB, LINKEDIN } from "@/data/site";
+import { EMAIL, RESUME, GITHUB, LINKEDIN, NOTION } from "@/data/site";
 
 const StoryScene = dynamic(() => import("./StoryScene"), {
   ssr: false,
@@ -63,6 +63,7 @@ export default function Story() {
           <p className="ctas">
             <a className="btn solid" href={RESUME} target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
             <a className="btn" href={GITHUB} target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a className="btn" href={NOTION} target="_blank" rel="noopener noreferrer">Full profile (Notion)</a>
           </p>
           <p className="cue">Scroll for the story ↓</p>
         </Chapter>

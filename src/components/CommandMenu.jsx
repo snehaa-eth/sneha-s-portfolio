@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { EMAIL, RESUME, GITHUB, LINKEDIN } from "@/data/site";
+import { EMAIL, RESUME, GITHUB, LINKEDIN, NOTION } from "@/data/site";
 
 const go = (id) => () => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
 const open = (url) => () => window.open(url, "_blank", "noopener");
@@ -21,6 +21,7 @@ export default function CommandMenu() {
     { label: "Case studies", hint: "Problem, build, tradeoff, result", run: go("cases") },
     { label: "Experience", hint: "Proof of Skill, StreamNFT", run: go("work") },
     { label: "Projects", hint: "AI, full-stack, web3", run: go("projects") },
+    { label: "Full profile (Notion)", hint: "Everything in one page", run: open(NOTION) },
     { label: "GitHub", hint: "snehaa-eth", run: open(GITHUB) },
     { label: "LinkedIn", hint: "Snehaa Gupta", run: open(LINKEDIN) },
   ], []);
