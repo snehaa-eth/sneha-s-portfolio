@@ -6,9 +6,9 @@ export const LINKEDIN = "https://www.linkedin.com/in/snehaa-gupta-239aa1201/";
 
 export const stats = [
   { big: "<1s", label: "Recruiter shortlist API, down from 10–14 s" },
-  { big: "98%+", label: "AI assessment rule pass rate, up from 94%" },
+  { big: "98%", label: "AI assessment rule pass rate, up from 94%" },
   { big: "1.08", label: "Mbps minimum to take an assessment, down from 2" },
-  { big: "267K", label: "users at StreamNFT, grown from ~5K as founding engineer" },
+  { big: "300ms", label: "StreamNFT loan marketplace API, down from ~1,000 ms" },
 ];
 
 export const cases = [
@@ -74,7 +74,20 @@ export const cases = [
     tradeoff:
       "Building beside the live app needs more disk and a slower pipeline, in exchange for zero downtime and a rollback that is just a swap.",
     result:
-      "Zero-downtime releases with automatic rollback, plus 200+ of the API's 261 test files written by me.",
+      "Zero-downtime releases with automatic rollback, backed by an API test suite I wrote most of: unit, integration and security tests.",
+  },
+  {
+    id: "loans",
+    title: "One query instead of merging in the browser",
+    tag: "Postgres",
+    problem:
+      "StreamNFT's loan marketplace fetched pools, bids and collections separately and merged them in the browser to find the best offer. Responses took about 1,000 ms.",
+    built:
+      "I moved the ranking into one PostgreSQL query with window functions over 28K+ loan offers, and served it from an in-memory cache that loads at startup and refreshes after every write.",
+    tradeoff:
+      "An in-memory cache is fast and simple, but it lives inside one server process. Running several servers would need a shared cache such as Redis.",
+    result:
+      "Response time fell to about 300 ms. Later, refreshing one chain left the combined all-chains view stale, so every per-chain refresh now clears that view too.",
   },
 ];
 
@@ -85,23 +98,27 @@ export const jobs = [
     note: "AI hiring platform · Mumbai",
     when: "Jan 2026 – now",
     points: [
+      "Own our learning platform (LMS) end to end, from API to frontend, and I'm the point of contact for its client companies.",
+      "Cut the recruiter shortlist API from 10–14 s to under 1 s by moving a blocking LLM call off the read path.",
+      "Voice-AI calling and scheduling on Twilio, Exotel and ElevenLabs: 8,000+ completed candidate calls.",
       "AI interview-integrity pipeline: MediaPipe, AWS Transcribe and Gemini into one verdict.",
       "Extended our AI agent to WhatsApp: tool calling, access guards, privacy-safe memory.",
-      "Own voice-AI scheduling on Twilio, Exotel and ElevenLabs with Cal.com and Google Calendar OAuth.",
-      "Semantic matchmaking on pgvector; LLM-as-judge eval raising rule pass rate from 94% to 98–100%.",
+      "Semantic matching on pgvector; an LLM-judged eval took the AI task generator's rule pass rate from 94% to 98%.",
       "CI/CD on GitHub Actions with zero-downtime EC2 deploys and automatic rollback.",
     ],
   },
   {
-    role: "Founding Engineer",
+    role: "Software Engineering Intern, then Founding Engineer",
     org: "Dan Labs / StreamNFT",
     note: "Remote",
     when: "Jan 2024 – Dec 2025",
     points: [
-      "Joined as a frontend intern while finishing my B.Tech; grew into backend and smart contracts.",
-      "Helped scale the product from ~5K to 267K users (~6.7K MAU).",
-      "Shipped integrations with 10+ partner teams across ERC-721, ERC-1155 and custom standards.",
-      "Built an SDK that cut partner onboarding effort by ~40%; cut API latency from ~1,000 to ~300 ms.",
+      "Joined as an intern while finishing my B.Tech; went full-time in July 2024 across frontend, backend and smart contracts.",
+      "Built the backend and upgradeable Solidity contract for Bitcoin-backed USDT loans: Taproot escrow, PSBT signing, and SPV proof checks before funds are released.",
+      "Fixed critical contract flaws found in review, including a pool anyone could drain.",
+      "Cut the loan marketplace API from ~1,000 ms to ~300 ms with one PostgreSQL query and an in-memory cache.",
+      "Built the NFT SDK for 5 chains; 10+ partner integrations went live, including SKALE and OpenCampus.",
+      "Built a token-gated AI hub: a Next.js chat UI on a FastAPI image service running Gemini.",
     ],
   },
 ];
@@ -117,8 +134,8 @@ export const projects = [
   {
     title: "Alloy",
     kind: ["Full-stack", "Web3"],
-    text: "Fractional U.S. stocks for users in India, Africa, LATAM and SEA through themed baskets, with KYC-compliant trading.",
-    tech: "TypeScript · Solidity · Docker · Dinari SDK",
+    text: "Invest in U.S. stocks through themed baskets. Validated, rate-limited API, on-chain event indexer, and unit and end-to-end tests.",
+    tech: "Next.js · Express · MongoDB · Solidity · Ponder",
     image: "/images/alloy.jpeg",
     live: "https://alloyfi.vercel.app",
     code: "https://github.com/snehaa-eth/alloy",

@@ -7,7 +7,7 @@ const body = Inter({ subsets: ["latin"], variable: "--font-body" });
 export const metadata = {
   title: "Snehaa Gupta · Product Engineer",
   description:
-    "Product engineer who builds end to end: full-stack apps, backends, AI features and cloud infrastructure. Founding engineer on a product that grew to 267K users.",
+    "Product engineer who builds end to end: full-stack apps, backends, AI features, smart contracts and cloud infrastructure. Now at Proof of Skill, previously founding engineer at StreamNFT.",
   openGraph: {
     title: "Snehaa Gupta · Product Engineer",
     description: "Full-stack, backend, AI and cloud. A scroll story plus case studies with real numbers.",

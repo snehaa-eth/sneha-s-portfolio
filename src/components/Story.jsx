@@ -36,8 +36,8 @@ export default function Story() {
     const c = Math.round(v * 4);
     if (c !== ch) setCh(c);
   });
-  const users = useTransform(scrollYProgress, [0.25, 0.42], [5, 267], { clamp: true });
-  const usersText = useTransform(users, (v) => `${Math.round(v)}K`);
+  const latency = useTransform(scrollYProgress, [0.25, 0.42], [1000, 300], { clamp: true });
+  const latencyText = useTransform(latency, (v) => `${Math.round(v / 10) * 10}ms`);
 
   return (
     <section id="top" className="story" ref={ref} aria-label="My story">
@@ -58,7 +58,7 @@ export default function Story() {
           <h1>I build products end to end, from the first user conversation to production.</h1>
           <p className="lede">
             Full-stack web apps, backends and APIs, AI features, smart contracts, and the
-            cloud infrastructure they run on. ~3 years at early-stage startups.
+            cloud infrastructure they run on. At early-stage startups since 2024.
           </p>
           <p className="ctas">
             <a className="btn solid" href={RESUME} target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
@@ -86,12 +86,12 @@ export default function Story() {
         <Chapter n={2}>
           <p className="eyebrow">2024 – 2025 · Dan Labs / StreamNFT</p>
           <h2>Then one product, end to end.</h2>
-          <p className="counter"><motion.span>{usersText}</motion.span><small>users, from ~5K</small></p>
+          <p className="counter"><motion.span>{latencyText}</motion.span><small>loan API, from ~1,000 ms</small></p>
           <p className="lede">
-            I joined as a frontend intern and grew into the founding engineer, owning
-            frontend, backend and smart contracts. I worked directly with 10+ partner teams,
-            built an SDK that cut their onboarding effort by ~40%, and cut API latency from
-            ~1,000 to ~300 ms.
+            I joined as an intern and became the founding engineer, working across
+            frontend, backend and smart contracts. I built Bitcoin-backed lending and an
+            NFT SDK for 5 chains, and took 10+ partner integrations live, including SKALE
+            and OpenCampus.
           </p>
         </Chapter>
 
@@ -99,9 +99,9 @@ export default function Story() {
           <p className="eyebrow">2026 · Proof of Skill</p>
           <h2>Now: an AI hiring platform, across the whole stack.</h2>
           <p className="lede">
-            I build features and the systems under them: an integrity check for recorded
-            interviews, video recording that adapts to slow connections, recruiter workflows,
-            semantic search on pgvector, and zero-downtime deploys on AWS. One fix took a
+            I own our learning platform end to end and build the systems around it: voice-AI
+            calls, an integrity check for recorded interviews, video recording that adapts to
+            slow connections, and semantic search on pgvector. One fix took a
             recruiter API from 10–14 s to under 1 s.
           </p>
           <p className="hint">Click a glowing node to read the story behind it.</p>
