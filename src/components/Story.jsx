@@ -78,7 +78,7 @@ export default function Story() {
           </p>
           <div className="minis">
             <p><b>15+</b>hackathon wins</p>
-            <p><b>25+</b>merged open-source PRs</p>
+            <p><b>20+</b>merged open-source PRs</p>
             <p><b>1.6K</b>devs at my Starknet workshop</p>
           </div>
         </Chapter>
