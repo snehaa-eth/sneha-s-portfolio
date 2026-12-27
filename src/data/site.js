@@ -5,8 +5,8 @@ export const NOTION = "https://deeply-wolf-ec1.notion.site/Snehaa-Gupta-snehaa-e
 export const LINKEDIN = "https://www.linkedin.com/in/snehaa-gupta-239aa1201/";
 
 export const stats = [
-  { big: "<1s", label: "Recruiter shortlist API, down from 10–14 s" },
-  { big: "98%", label: "AI assessment rule pass rate, up from 94%" },
+  { big: "<1s", label: "API behind recruiters' ranked candidate list, down from 10–14 s" },
+  { big: "8,000+", label: "Completed voice-AI candidate calls on the system I built" },
   { big: "1.08", label: "Mbps minimum to take an assessment, down from 2" },
   { big: "300ms", label: "StreamNFT loan marketplace API, down from ~1,000 ms" },
 ];
@@ -99,11 +99,11 @@ export const jobs = [
     when: "Jan 2026 – now",
     points: [
       "Own our learning platform (LMS) end to end, from API to frontend, and I'm the point of contact for its client companies.",
-      "Cut the recruiter shortlist API from 10–14 s to under 1 s by moving a blocking LLM call off the read path.",
+      "Cut the API behind recruiters' ranked candidate list from 10–14 s to under 1 s by no longer calling an LLM for every candidate on each request.",
       "Voice-AI calling and scheduling on Twilio, Exotel and ElevenLabs: 8,000+ completed candidate calls.",
       "AI interview-integrity pipeline: MediaPipe, AWS Transcribe and Gemini into one verdict.",
       "Extended our AI agent to WhatsApp: tool calling, access guards, privacy-safe memory.",
-      "Semantic matching on pgvector; an LLM-judged eval took the AI task generator's rule pass rate from 94% to 98%.",
+      "Semantic matching on pgvector, and an eval with an LLM judge that caught a prompt version which passed every rule but lowered task quality from 4.39 to 4.15 out of 5.",
       "CI/CD on GitHub Actions with zero-downtime EC2 deploys and automatic rollback.",
     ],
   },
@@ -215,6 +215,6 @@ export const projects = [
 
 export const recognition = [
   { big: "15+", label: "Hackathon wins, including Sozu AI Hack, Flow Asia, Ethena and Taiko Grant Factory" },
-  { big: "25+", label: "Merged open-source PRs across 7 projects; OnlyDust Fellowship (Starknet.id)" },
+  { big: "20+", label: "Merged open-source PRs across 7 projects; OnlyDust Fellowship (Starknet.id)" },
   { big: "1.6K", label: "Developers at my Starknet workshop; I also teach AI agent systems and Cairo" },
 ];
